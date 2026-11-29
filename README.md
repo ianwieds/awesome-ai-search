@@ -62,6 +62,7 @@ AI search answers a question in words, with sources, instead of handing back a p
 - [Firecrawl Search](https://docs.firecrawl.dev/features/search) - Firecrawl endpoint that searches the web and returns each result as clean markdown.
 - [Jina Reader](https://jina.ai/reader/) - URL-prefix API that turns any page into LLM-ready text and runs web searches the same way.
 - [Kagi FastGPT API](https://help.kagi.com/kagi/api/fastgpt.html) - API that answers a query with an LLM summary of Kagi Search results.
+- [Keenable](https://keenable.ai/) - Search and fetch API that returns ranked results and pages as clean markdown for agents.
 - [Linkup](https://www.linkup.so/) - Web search API for AI apps that returns sourced answers or raw results.
 - [Ollama web search](https://docs.ollama.com/capabilities/web-search) - Ollama API and tool that gives local and cloud models live web results.
 - [Parallel](https://parallel.ai/) - Search, extract and research APIs built for AI agents.
