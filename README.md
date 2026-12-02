@@ -164,6 +164,7 @@ AI search answers a question in words, with sources, instead of handing back a p
 - [Bluefish](https://www.bluefishai.com/) - Enterprise platform that tracks and shapes how AI assistants describe a brand.
 - [Brandlight](https://www.brandlight.ai/) - Enterprise platform that monitors brand presence in AI answers and their sources.
 - [Evertune](https://www.evertune.ai/) - Measures how AI models see a brand across large samples of prompts.
+- [Fenn.sh](https://fenn.sh/) - Checks how ChatGPT, Claude, Gemini, Perplexity and Grok answer buyer prompts about a business and which competitors they name instead.
 - [Gauge](https://www.withgauge.com/) - Tracks a brand across ChatGPT, Gemini, Perplexity and AI search with GEO advice.
 - [Goodie](https://higoodie.com/) - Monitors and improves brand visibility across AI answer engines.
 - [Knowatoa](https://knowatoa.com/) - Tracks how ChatGPT, Claude and Perplexity mention a brand against competitors.
